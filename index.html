@@ -46,7 +46,9 @@
   <script type="module" src="./app.bundle.js"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));
+      const registerWorker = () => navigator.serviceWorker.register('./sw.js');
+      if (document.readyState === 'complete') registerWorker();
+      else window.addEventListener('load', registerWorker, {once: true});
     }
   </script>
 </body>
