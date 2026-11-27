@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>HOLO ARCHIVE — 深空全息收藏</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="深空全息收藏首页">HOLO ARCHIVE</a>
+    <span id="edition" class="edition">01 / 20</span>
+  </header>
+
+  <main class="display" aria-label="深空悬浮全息卡片画廊">
+    <div id="stage" tabindex="0" role="application" aria-label="单卡深空全息收藏：卡背初始为黑白，长按或点击背面沿金色线条和边缘逐渐充能并恢复原有色彩，化为金色粒子消散后由粉色微光花瓣聚合成一张卡；点击背面翻面，点击正面放大浏览并呈现立体氛围，再次点击返回；双击或左右滑动切换下一张；点击已收纳卡槽重新观看；F 操作，R 复位，S 保存。">
+      <div id="loading" role="status">ENTERING DEEP SPACE</div>
+    </div>
+    <button id="prev" class="nav-button nav-prev" type="button" aria-label="上一张卡片">‹</button>
+    <button id="next" class="nav-button nav-next" type="button" aria-label="下一张卡片">›</button>
+    <div class="card-meta">
+      <span id="masthead" class="masthead">BUNNY NIGHT</span>
+      <output id="counter" class="counter" aria-live="polite">01 / 20</output>
+    </div>
+    <div class="dock" aria-label="卡片操作">
+      <div class="dock-copy">
+        <span id="hint" class="hint">HOLD OR TAP · DOUBLE-CLICK FOR NEXT</span>
+        <div class="charge-track" aria-hidden="true"><span id="charge-fill"></span></div>
+      </div>
+      <button id="flip" type="button">IGNITE</button>
+      <button id="save" type="button">SAVE</button>
+    </div>
+  </main>
+
+  <nav id="card-slot" class="card-slot" aria-label="已呈现卡片收纳卡槽"></nav>
+
+  <script type="module" src="./app.bundle.js"></script>
+</body>
+</html>

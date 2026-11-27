@@ -1,0 +1,814 @@
+{
+  "title": "HOLO ARCHIVE",
+  "version": 5,
+  "subtitle": "设计小助理 · 深空全息收藏",
+  "collection": "DEEP SPACE COLLECTION",
+  "total": 20,
+  "parameters": {
+    "foil": 0.72,
+    "subjectScale": 1.06,
+    "subjectDepth": 0.42,
+    "backgroundDepth": -0.3
+  },
+  "backAssets": {
+    "base": "./assets/cards/card-back-base-v4.webp",
+    "frame": "./assets/cards/card-back-frame-v4.webp",
+    "badge": "./assets/cards/card-back-badge-v4.webp",
+    "frameGoldMask": "./assets/cards/card-back-frame-gold-mask-v4.webp",
+    "badgeGoldMask": "./assets/cards/card-back-badge-gold-mask-v4.webp",
+    "color": "./assets/cards/card-back-original.webp",
+    "goldMask": "./assets/cards/card-back-gold-mask.webp"
+  },
+  "backLayerMetadata": {
+    "method": "shared cover transform; full-bleed original artwork; independent aligned RGBA decorations; hue+luminance+local-ridge gold masks",
+    "sourceSize": [
+      1298,
+      1817
+    ],
+    "outputSize": [
+      1024,
+      1792
+    ],
+    "decorativeSize": [
+      1024,
+      1792
+    ],
+    "decorativeOffset": [
+      0,
+      0
+    ],
+    "alignment": "base, frame, badge and both masks use the identical scale and offset",
+    "base": "card-back-base-v4.webp",
+    "frame": "card-back-frame-v4.webp",
+    "badge": "card-back-badge-v4.webp",
+    "frameGoldMask": "card-back-frame-gold-mask-v4.webp",
+    "badgeGoldMask": "card-back-badge-gold-mask-v4.webp",
+    "masks": {
+      "frameGoldMask": {
+        "nonzeroPixels": 152458,
+        "linePixels": 64849,
+        "coverageRatio": 0.083083,
+        "bbox": [
+          0,
+          13,
+          1024,
+          1783
+        ]
+      },
+      "badgeGoldMask": {
+        "nonzeroPixels": 134624,
+        "linePixels": 69943,
+        "coverageRatio": 0.073364,
+        "bbox": [
+          0,
+          372,
+          1024,
+          1404
+        ]
+      }
+    },
+    "layeredCompositeMeanAbsoluteDifference": 20.7347,
+    "qa": {
+      "composite": "qa/card-back-layered-v4.png",
+      "glow": "qa/card-back-layered-glow-v4.png",
+      "breakdown": "qa/card-back-layer-breakdown-v4.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "card-16",
+      "index": 1,
+      "sourceNumber": 16,
+      "title": "兔夜盛装",
+      "subtitle": "BUNNY NIGHT",
+      "masthead": "BunnyNight晚宴",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\16-BunnyNight晚宴",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "spark",
+        "colors": [
+          "#E8C77A",
+          "#9C8CFF"
+        ],
+        "label": "夜色流光"
+      },
+      "assets": {
+        "background": "./assets/cards/card-16-background.webp",
+        "subject": "./assets/cards/card-16-subject.webp",
+        "text": "./assets/cards/card-16-text.webp",
+        "lineart": "./assets/cards/card-16-lineart.webp",
+        "thumbnail": "./assets/cards/card-16-thumb.webp"
+      }
+    },
+    {
+      "id": "card-17",
+      "index": 2,
+      "sourceNumber": 17,
+      "title": "废墟幸存者",
+      "subtitle": "SURVIVOR",
+      "masthead": "Survivor机能",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\17-Survivor机能",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "ember",
+        "colors": [
+          "#F0A35E",
+          "#8FB6D8"
+        ],
+        "label": "余烬微光"
+      },
+      "assets": {
+        "background": "./assets/cards/card-17-background.webp",
+        "subject": "./assets/cards/card-17-subject.webp",
+        "text": "./assets/cards/card-17-text.webp",
+        "lineart": "./assets/cards/card-17-lineart.webp",
+        "thumbnail": "./assets/cards/card-17-thumb.webp"
+      }
+    },
+    {
+      "id": "card-18",
+      "index": 3,
+      "sourceNumber": 18,
+      "title": "甜点日常",
+      "subtitle": "PATISSERIE",
+      "masthead": "Patisserie甜品",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\18-Patisserie甜品",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "heart",
+        "colors": [
+          "#F39AB8",
+          "#FFE7D1"
+        ],
+        "label": "甜蜜心意"
+      },
+      "assets": {
+        "background": "./assets/cards/card-18-background.webp",
+        "subject": "./assets/cards/card-18-subject.webp",
+        "text": "./assets/cards/card-18-text.webp",
+        "lineart": "./assets/cards/card-18-lineart.webp",
+        "thumbnail": "./assets/cards/card-18-thumb.webp"
+      }
+    },
+    {
+      "id": "card-20",
+      "index": 4,
+      "sourceNumber": 20,
+      "title": "秘法学徒",
+      "subtitle": "WIZARD",
+      "masthead": "Wizard魔法",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\20-Wizard魔法",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "magic",
+        "colors": [
+          "#71E6A2",
+          "#75D9FF"
+        ],
+        "label": "秘法粒子"
+      },
+      "assets": {
+        "background": "./assets/cards/card-20-background.webp",
+        "subject": "./assets/cards/card-20-subject.webp",
+        "text": "./assets/cards/card-20-text.webp",
+        "lineart": "./assets/cards/card-20-lineart.webp",
+        "thumbnail": "./assets/cards/card-20-thumb.webp"
+      }
+    },
+    {
+      "id": "card-21",
+      "index": 5,
+      "sourceNumber": 21,
+      "title": "夏日礼服",
+      "subtitle": "SUMMER DRESS",
+      "masthead": "SummerDress碎花",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\21-SummerDress碎花",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": "source-fixes/card21-subject-repaired.png",
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#FFF4D6",
+          "#F6D77A"
+        ],
+        "label": "夏日花瓣"
+      },
+      "assets": {
+        "background": "./assets/cards/card-21-background.webp",
+        "subject": "./assets/cards/card-21-subject.webp",
+        "text": "./assets/cards/card-21-text.webp",
+        "lineart": "./assets/cards/card-21-lineart.webp",
+        "thumbnail": "./assets/cards/card-21-thumb.webp"
+      }
+    },
+    {
+      "id": "card-22",
+      "index": 6,
+      "sourceNumber": 22,
+      "title": "公主盛典",
+      "subtitle": "PRINCESS",
+      "masthead": "Princess礼服",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\22-Princess礼服",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#FFFFFF",
+          "#CFE2FF"
+        ],
+        "label": "纯白花瓣"
+      },
+      "assets": {
+        "background": "./assets/cards/card-22-background.webp",
+        "subject": "./assets/cards/card-22-subject.webp",
+        "text": "./assets/cards/card-22-text.webp",
+        "lineart": "./assets/cards/card-22-lineart.webp",
+        "thumbnail": "./assets/cards/card-22-thumb.webp"
+      }
+    },
+    {
+      "id": "card-23",
+      "index": 7,
+      "sourceNumber": 23,
+      "title": "学院日常",
+      "subtitle": "UNIFORM",
+      "masthead": "Uniform校服",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\23-Uniform校服",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#F7BED2",
+          "#FFF1F5"
+        ],
+        "label": "樱花点缀"
+      },
+      "assets": {
+        "background": "./assets/cards/card-23-background.webp",
+        "subject": "./assets/cards/card-23-subject.webp",
+        "text": "./assets/cards/card-23-text.webp",
+        "lineart": "./assets/cards/card-23-lineart.webp",
+        "thumbnail": "./assets/cards/card-23-thumb.webp"
+      }
+    },
+    {
+      "id": "card-25",
+      "index": 8,
+      "sourceNumber": 25,
+      "title": "学院漫步",
+      "subtitle": "ACADEMY",
+      "masthead": "Academy军装",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\25-Academy军装",
+      "subjectSourceDirectory": "D:\\AIwork\\CARD\\补充",
+      "subjectSourceFile": "2.png",
+      "subjectSourceRevision": "supplement-v5",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": "cleaned supplement complete character: source-fixes/card25-supplement-character-cleaned-v5.png; v5 final-resolution edge repair",
+      "subjectCleanup": {
+        "status": "cleaned complete character",
+        "version": 5,
+        "sourceCleanupVersion": 3,
+        "sourceRevision": "supplement-v5",
+        "sourceFile": "补充/2.png",
+        "method": "v3 protected matte cleanup: alpha floor 16, conditional weak-component removal, coherent-detail guard, low-alpha halo attenuation, and opaque-neighbor RGB decontamination; alpha>=224 core frozen",
+        "sourceSize": [
+          1152,
+          2047
+        ],
+        "output": "source-fixes/card25-supplement-character-cleaned-v5.png",
+        "structureChanged": false,
+        "opaqueCoreThreshold": 224,
+        "alphaNoiseFloor": 16,
+        "isolatedWeakSpeckPixelsRemoved": 0,
+        "protectedFineStrandPixels": 0,
+        "weakHaloPixelsAttenuated": 2591,
+        "weakHaloPixelsRemoved": 1316,
+        "edgeColorPixelsAdjusted": 16695,
+        "protectedCoherentDetailPixels": 25557,
+        "lowAlphaColoredNoiseBefore": 17962,
+        "lowAlphaColoredNoiseAfter": 0,
+        "weakAlphaColoredPixelsBefore": 8017,
+        "weakAlphaColoredPixelsAfter": 6539,
+        "hiddenRgbPixelsBefore": 1685417,
+        "hiddenRgbPixelsAfter": 0,
+        "edgeContaminationBefore": 15148,
+        "edgeContaminationAfter": 2,
+        "coloredEdgeContaminationBefore": 17967,
+        "coloredEdgeContaminationAfter": 812,
+        "meanEdgeColorDistanceBefore": 223.942,
+        "meanEdgeColorDistanceAfter": 23.456,
+        "opaquePixelsBefore": 600828,
+        "opaquePixelsAfter": 600828,
+        "opaqueRgbPixelsChanged": 0,
+        "opaqueAlphaPixelsChanged": 0,
+        "opaqueStructureDifference": 0,
+        "finalResolution": {
+          "method": "v5 final-resolution matte repair after Lanczos fit; low-alpha floor, guarded halo attenuation, opaque-neighbor RGB decontamination; alpha>=224 core frozen",
+          "size": [
+            1024,
+            1792
+          ],
+          "output": "source-fixes/card25-supplement-final-clean-v5.png",
+          "structureChanged": false,
+          "weakEdgePixelsAttenuated": 9853,
+          "edgeColorPixelsAdjusted": 9378,
+          "protectedCoherentDetailPixels": 14876,
+          "lowAlphaColoredNoiseBefore": 3115,
+          "lowAlphaColoredNoiseAfter": 0,
+          "edgeContaminationBefore": 192,
+          "edgeContaminationAfter": 14,
+          "coloredEdgeContaminationBefore": 1152,
+          "coloredEdgeContaminationAfter": 59,
+          "meanEdgeColorDistanceBefore": 37.179,
+          "meanEdgeColorDistanceAfter": 25.279,
+          "opaqueRgbPixelsChanged": 0,
+          "opaqueAlphaPixelsChanged": 0,
+          "opaqueStructureDifference": 0
+        }
+      },
+      "theme": {
+        "shape": "spark",
+        "colors": [
+          "#D9BC72",
+          "#8899C9"
+        ],
+        "label": "学院金光"
+      },
+      "assets": {
+        "background": "./assets/cards/card-25-background.webp",
+        "subject": "./assets/cards/card-25-subject.webp",
+        "text": "./assets/cards/card-25-text.webp",
+        "lineart": "./assets/cards/card-25-lineart.webp",
+        "thumbnail": "./assets/cards/card-25-thumb.webp"
+      }
+    },
+    {
+      "id": "card-27",
+      "index": 9,
+      "sourceNumber": 27,
+      "title": "海风水手",
+      "subtitle": "SAILOR",
+      "masthead": "Sailor水手",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\27-Sailor水手",
+      "subjectSourceDirectory": "D:\\AIwork\\CARD\\补充",
+      "subjectSourceFile": "立绘.png",
+      "subjectSourceRevision": "supplement-v5",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": "cleaned supplement complete character: source-fixes/card27-supplement-character-cleaned-v5.png; v5 final-resolution edge repair",
+      "subjectCleanup": {
+        "status": "cleaned complete character",
+        "version": 5,
+        "sourceCleanupVersion": 3,
+        "sourceRevision": "supplement-v5",
+        "sourceFile": "补充/立绘.png",
+        "method": "v3 protected matte cleanup: alpha floor 16, conditional weak-component removal, coherent-detail guard, low-alpha halo attenuation, and opaque-neighbor RGB decontamination; alpha>=224 core frozen",
+        "sourceSize": [
+          1152,
+          2047
+        ],
+        "output": "source-fixes/card27-supplement-character-cleaned-v5.png",
+        "structureChanged": false,
+        "opaqueCoreThreshold": 224,
+        "alphaNoiseFloor": 16,
+        "isolatedWeakSpeckPixelsRemoved": 62,
+        "protectedFineStrandPixels": 0,
+        "weakHaloPixelsAttenuated": 3605,
+        "weakHaloPixelsRemoved": 1652,
+        "edgeColorPixelsAdjusted": 18884,
+        "protectedCoherentDetailPixels": 30470,
+        "lowAlphaColoredNoiseBefore": 20104,
+        "lowAlphaColoredNoiseAfter": 0,
+        "weakAlphaColoredPixelsBefore": 9844,
+        "weakAlphaColoredPixelsAfter": 8222,
+        "hiddenRgbPixelsBefore": 1800407,
+        "hiddenRgbPixelsAfter": 0,
+        "edgeContaminationBefore": 16413,
+        "edgeContaminationAfter": 41,
+        "coloredEdgeContaminationBefore": 18244,
+        "coloredEdgeContaminationAfter": 910,
+        "meanEdgeColorDistanceBefore": 149.272,
+        "meanEdgeColorDistanceAfter": 21.613,
+        "opaquePixelsBefore": 468209,
+        "opaquePixelsAfter": 468209,
+        "opaqueRgbPixelsChanged": 0,
+        "opaqueAlphaPixelsChanged": 0,
+        "opaqueStructureDifference": 0,
+        "finalResolution": {
+          "method": "v5 final-resolution matte repair after Lanczos fit; low-alpha floor, guarded halo attenuation, opaque-neighbor RGB decontamination; alpha>=224 core frozen",
+          "size": [
+            1024,
+            1792
+          ],
+          "output": "source-fixes/card27-supplement-final-clean-v5.png",
+          "structureChanged": false,
+          "weakEdgePixelsAttenuated": 11723,
+          "edgeColorPixelsAdjusted": 11753,
+          "protectedCoherentDetailPixels": 17145,
+          "lowAlphaColoredNoiseBefore": 5691,
+          "lowAlphaColoredNoiseAfter": 0,
+          "edgeContaminationBefore": 730,
+          "edgeContaminationAfter": 45,
+          "coloredEdgeContaminationBefore": 1935,
+          "coloredEdgeContaminationAfter": 119,
+          "meanEdgeColorDistanceBefore": 39.876,
+          "meanEdgeColorDistanceAfter": 25.557,
+          "opaqueRgbPixelsChanged": 0,
+          "opaqueAlphaPixelsChanged": 0,
+          "opaqueStructureDifference": 0
+        }
+      },
+      "theme": {
+        "shape": "bubble",
+        "colors": [
+          "#83D9E8",
+          "#E8FBFF"
+        ],
+        "label": "海风水泡"
+      },
+      "assets": {
+        "background": "./assets/cards/card-27-background.webp",
+        "subject": "./assets/cards/card-27-subject.webp",
+        "text": "./assets/cards/card-27-text.webp",
+        "lineart": "./assets/cards/card-27-lineart.webp",
+        "thumbnail": "./assets/cards/card-27-thumb.webp"
+      }
+    },
+    {
+      "id": "card-28",
+      "index": 10,
+      "sourceNumber": 28,
+      "title": "甜酷日常",
+      "subtitle": "SWEET PUNK",
+      "masthead": "SweetPunk甜酷",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\28-SweetPunk甜酷",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "heart",
+        "colors": [
+          "#EF83B5",
+          "#B798F4"
+        ],
+        "label": "甜酷心意"
+      },
+      "assets": {
+        "background": "./assets/cards/card-28-background.webp",
+        "subject": "./assets/cards/card-28-subject.webp",
+        "text": "./assets/cards/card-28-text.webp",
+        "lineart": "./assets/cards/card-28-lineart.webp",
+        "thumbnail": "./assets/cards/card-28-thumb.webp"
+      }
+    },
+    {
+      "id": "card-33",
+      "index": 11,
+      "sourceNumber": 33,
+      "title": "校园时光",
+      "subtitle": "SCHOOL DAY",
+      "masthead": "SchoolDay-JK",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\33-SchoolDay-JK",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#F6C4D5",
+          "#FFF4F7"
+        ],
+        "label": "校园樱花"
+      },
+      "assets": {
+        "background": "./assets/cards/card-33-background.webp",
+        "subject": "./assets/cards/card-33-subject.webp",
+        "text": "./assets/cards/card-33-text.webp",
+        "lineart": "./assets/cards/card-33-lineart.webp",
+        "thumbnail": "./assets/cards/card-33-thumb.webp"
+      }
+    },
+    {
+      "id": "card-34",
+      "index": 12,
+      "sourceNumber": 34,
+      "title": "咖啡时光",
+      "subtitle": "CAFE TIME",
+      "masthead": "CafeTime咖啡馆女仆",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\34-CafeTime咖啡馆女仆",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "heart",
+        "colors": [
+          "#E8B077",
+          "#E89CA2"
+        ],
+        "label": "咖啡暖意"
+      },
+      "assets": {
+        "background": "./assets/cards/card-34-background.webp",
+        "subject": "./assets/cards/card-34-subject.webp",
+        "text": "./assets/cards/card-34-text.webp",
+        "lineart": "./assets/cards/card-34-lineart.webp",
+        "thumbnail": "./assets/cards/card-34-thumb.webp"
+      }
+    },
+    {
+      "id": "card-35",
+      "index": 13,
+      "sourceNumber": 35,
+      "title": "蓝调女仆",
+      "subtitle": "BLUE MAID",
+      "masthead": "BlueMaid浅蓝女仆",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\35-BlueMaid浅蓝女仆",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "bubble",
+        "colors": [
+          "#91C9F4",
+          "#F1F8FF"
+        ],
+        "label": "浅蓝水光"
+      },
+      "assets": {
+        "background": "./assets/cards/card-35-background.webp",
+        "subject": "./assets/cards/card-35-subject.webp",
+        "text": "./assets/cards/card-35-text.webp",
+        "lineart": "./assets/cards/card-35-lineart.webp",
+        "thumbnail": "./assets/cards/card-35-thumb.webp"
+      }
+    },
+    {
+      "id": "card-37",
+      "index": 14,
+      "sourceNumber": 37,
+      "title": "慵懒居家",
+      "subtitle": "COZY",
+      "masthead": "Cozy毛衣",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\37-Cozy毛衣",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "dust",
+        "colors": [
+          "#E7C795",
+          "#F5E9D2"
+        ],
+        "label": "居家暖尘"
+      },
+      "assets": {
+        "background": "./assets/cards/card-37-background.webp",
+        "subject": "./assets/cards/card-37-subject.webp",
+        "text": "./assets/cards/card-37-text.webp",
+        "lineart": "./assets/cards/card-37-lineart.webp",
+        "thumbnail": "./assets/cards/card-37-thumb.webp"
+      }
+    },
+    {
+      "id": "card-38",
+      "index": 15,
+      "sourceNumber": 38,
+      "title": "蜜桃校园",
+      "subtitle": "PEACH DAY",
+      "masthead": "PeachDay桃裙",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\38-PeachDay桃裙",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#F5B7A9",
+          "#FFE8D6"
+        ],
+        "label": "蜜桃花瓣"
+      },
+      "assets": {
+        "background": "./assets/cards/card-38-background.webp",
+        "subject": "./assets/cards/card-38-subject.webp",
+        "text": "./assets/cards/card-38-text.webp",
+        "lineart": "./assets/cards/card-38-lineart.webp",
+        "thumbnail": "./assets/cards/card-38-thumb.webp"
+      }
+    },
+    {
+      "id": "card-39",
+      "index": 16,
+      "sourceNumber": 39,
+      "title": "静谧书房",
+      "subtitle": "LIBRARY",
+      "masthead": "Library学院",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\39-Library学院",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "dust",
+        "colors": [
+          "#D8BC80",
+          "#F2E8CC"
+        ],
+        "label": "书页金尘"
+      },
+      "assets": {
+        "background": "./assets/cards/card-39-background.webp",
+        "subject": "./assets/cards/card-39-subject.webp",
+        "text": "./assets/cards/card-39-text.webp",
+        "lineart": "./assets/cards/card-39-lineart.webp",
+        "thumbnail": "./assets/cards/card-39-thumb.webp"
+      }
+    },
+    {
+      "id": "card-40",
+      "index": 17,
+      "sourceNumber": 40,
+      "title": "田园花园",
+      "subtitle": "GARDEN",
+      "masthead": "Garden田园",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\40-Garden田园",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "leaf",
+        "colors": [
+          "#83B98A",
+          "#E7A9B7"
+        ],
+        "label": "花园叶影"
+      },
+      "assets": {
+        "background": "./assets/cards/card-40-background.webp",
+        "subject": "./assets/cards/card-40-subject.webp",
+        "text": "./assets/cards/card-40-text.webp",
+        "lineart": "./assets/cards/card-40-lineart.webp",
+        "thumbnail": "./assets/cards/card-40-thumb.webp"
+      }
+    },
+    {
+      "id": "card-41",
+      "index": 18,
+      "sourceNumber": 41,
+      "title": "紫罗兰",
+      "subtitle": "VIOLET",
+      "masthead": "Violet紫裙",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\41-Violet紫裙",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#B79AE8",
+          "#E4B6D7"
+        ],
+        "label": "紫罗兰花瓣"
+      },
+      "assets": {
+        "background": "./assets/cards/card-41-background.webp",
+        "subject": "./assets/cards/card-41-subject.webp",
+        "text": "./assets/cards/card-41-text.webp",
+        "lineart": "./assets/cards/card-41-lineart.webp",
+        "thumbnail": "./assets/cards/card-41-thumb.webp"
+      }
+    },
+    {
+      "id": "card-42",
+      "index": 19,
+      "sourceNumber": 42,
+      "title": "女仆工坊",
+      "subtitle": "MAID",
+      "masthead": "MAID经典女仆",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\42-MAID经典女仆",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": null,
+      "theme": {
+        "shape": "heart",
+        "colors": [
+          "#D9829C",
+          "#F7DFD0"
+        ],
+        "label": "女仆心意"
+      },
+      "assets": {
+        "background": "./assets/cards/card-42-background.webp",
+        "subject": "./assets/cards/card-42-subject.webp",
+        "text": "./assets/cards/card-42-text.webp",
+        "lineart": "./assets/cards/card-42-lineart.webp",
+        "thumbnail": "./assets/cards/card-42-thumb.webp"
+      }
+    },
+    {
+      "id": "card-43",
+      "index": 20,
+      "sourceNumber": 43,
+      "title": "玫瑰室内",
+      "subtitle": "ROSE",
+      "masthead": "Rose和风",
+      "sourceDirectory": "D:\\AIwork\\CARD\\海报图层\\海报图层\\43-Rose和风",
+      "subjectSourceDirectory": "D:\\AIwork\\CARD\\补充",
+      "subjectSourceFile": "1.png",
+      "subjectSourceRevision": "supplement-v5",
+      "layers": "provided-background-subject-text",
+      "textSubjectMask": "subject-alpha-dilation-5px",
+      "repair": "cleaned supplement complete character: source-fixes/card43-supplement-character-cleaned-v5.png; v5 final-resolution edge repair",
+      "subjectCleanup": {
+        "status": "cleaned complete character",
+        "version": 5,
+        "sourceCleanupVersion": 3,
+        "sourceRevision": "supplement-v5",
+        "sourceFile": "补充/1.png",
+        "method": "v3 protected matte cleanup: alpha floor 16, conditional weak-component removal, coherent-detail guard, low-alpha halo attenuation, and opaque-neighbor RGB decontamination; alpha>=224 core frozen",
+        "sourceSize": [
+          1152,
+          2047
+        ],
+        "output": "source-fixes/card43-supplement-character-cleaned-v5.png",
+        "structureChanged": false,
+        "opaqueCoreThreshold": 224,
+        "alphaNoiseFloor": 16,
+        "isolatedWeakSpeckPixelsRemoved": 55,
+        "protectedFineStrandPixels": 0,
+        "weakHaloPixelsAttenuated": 3523,
+        "weakHaloPixelsRemoved": 1617,
+        "edgeColorPixelsAdjusted": 18829,
+        "protectedCoherentDetailPixels": 28748,
+        "lowAlphaColoredNoiseBefore": 20971,
+        "lowAlphaColoredNoiseAfter": 0,
+        "weakAlphaColoredPixelsBefore": 9172,
+        "weakAlphaColoredPixelsAfter": 7741,
+        "hiddenRgbPixelsBefore": 1718303,
+        "hiddenRgbPixelsAfter": 0,
+        "edgeContaminationBefore": 17445,
+        "edgeContaminationAfter": 1,
+        "coloredEdgeContaminationBefore": 20804,
+        "coloredEdgeContaminationAfter": 788,
+        "meanEdgeColorDistanceBefore": 236.675,
+        "meanEdgeColorDistanceAfter": 22.174,
+        "opaquePixelsBefore": 554110,
+        "opaquePixelsAfter": 554110,
+        "opaqueRgbPixelsChanged": 0,
+        "opaqueAlphaPixelsChanged": 0,
+        "opaqueStructureDifference": 0,
+        "finalResolution": {
+          "method": "v5 final-resolution matte repair after Lanczos fit; low-alpha floor, guarded halo attenuation, opaque-neighbor RGB decontamination; alpha>=224 core frozen",
+          "size": [
+            1024,
+            1792
+          ],
+          "output": "source-fixes/card43-supplement-final-clean-v5.png",
+          "structureChanged": false,
+          "weakEdgePixelsAttenuated": 10259,
+          "edgeColorPixelsAdjusted": 10037,
+          "protectedCoherentDetailPixels": 16831,
+          "lowAlphaColoredNoiseBefore": 3252,
+          "lowAlphaColoredNoiseAfter": 0,
+          "edgeContaminationBefore": 159,
+          "edgeContaminationAfter": 23,
+          "coloredEdgeContaminationBefore": 1205,
+          "coloredEdgeContaminationAfter": 135,
+          "meanEdgeColorDistanceBefore": 34.837,
+          "meanEdgeColorDistanceAfter": 24.25,
+          "opaqueRgbPixelsChanged": 0,
+          "opaqueAlphaPixelsChanged": 0,
+          "opaqueStructureDifference": 0
+        }
+      },
+      "theme": {
+        "shape": "petal",
+        "colors": [
+          "#C94F70",
+          "#F2A7B9"
+        ],
+        "label": "玫瑰花瓣"
+      },
+      "assets": {
+        "background": "./assets/cards/card-43-background.webp",
+        "subject": "./assets/cards/card-43-subject.webp",
+        "text": "./assets/cards/card-43-text.webp",
+        "lineart": "./assets/cards/card-43-lineart.webp",
+        "thumbnail": "./assets/cards/card-43-thumb.webp"
+      }
+    }
+  ]
+}
