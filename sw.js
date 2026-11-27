@@ -1,4 +1,4 @@
-const CACHE_NAME = 'holo-archive-v5-pwa-v1';
+const CACHE_NAME = 'holo-archive-v5-pwa-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -12,20 +12,29 @@ const CORE_ASSETS = [
   './icons/apple-touch-icon.png',
 ];
 
+async function cacheCardAssets() {
+  const cache = await caches.open(CACHE_NAME);
+  const config = await fetch('./gallery-config.json', {cache: 'reload'}).then(response => response.json());
+  const assets = [...new Set([
+    ...Object.values(config.backAssets),
+    ...config.cards.flatMap(card => Object.values(card.assets)),
+  ])];
+  let cursor = 0;
+  async function worker() {
+    while (cursor < assets.length) {
+      const url = assets[cursor++];
+      try {
+        await cache.add(url);
+      } catch {}
+    }
+  }
+  await Promise.all(Array.from({length: 6}, worker));
+}
+
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
     await cache.addAll(CORE_ASSETS);
-    const config = await fetch('./gallery-config.json', {cache: 'reload'}).then(response => response.json());
-    const assets = [
-      ...Object.values(config.backAssets),
-      ...config.cards.flatMap(card => Object.values(card.assets)),
-    ];
-    await Promise.all(assets.map(async url => {
-      try {
-        await cache.add(url);
-      } catch {}
-    }));
     await self.skipWaiting();
   })());
 });
@@ -38,6 +47,7 @@ self.addEventListener('activate', event => {
       .map(key => caches.delete(key)));
     await self.clients.claim();
   })());
+  cacheCardAssets().catch(() => {});
 });
 
 self.addEventListener('fetch', event => {
