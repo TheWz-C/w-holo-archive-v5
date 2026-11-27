@@ -11,11 +11,11 @@
     "backgroundDepth": -0.3
   },
   "backAssets": {
-    "base": "./assets/cards/card-back-base-v4.webp",
-    "frame": "./assets/cards/card-back-frame-v4.webp",
-    "badge": "./assets/cards/card-back-badge-v4.webp",
-    "frameGoldMask": "./assets/cards/card-back-frame-gold-mask-v4.webp",
-    "badgeGoldMask": "./assets/cards/card-back-badge-gold-mask-v4.webp",
+    "base": "./assets/cards/card-back-base-v4-pwa.webp",
+    "frame": "./assets/cards/card-back-frame-v4-pwa.webp",
+    "badge": "./assets/cards/card-back-badge-v4-pwa.webp",
+    "frameGoldMask": "./assets/cards/card-back-frame-gold-mask-v4-pwa.webp",
+    "badgeGoldMask": "./assets/cards/card-back-badge-gold-mask-v4-pwa.webp",
     "color": "./assets/cards/card-back-original.webp",
     "goldMask": "./assets/cards/card-back-gold-mask.webp"
   },
@@ -38,11 +38,11 @@
       0
     ],
     "alignment": "base, frame, badge and both masks use the identical scale and offset",
-    "base": "card-back-base-v4.webp",
-    "frame": "card-back-frame-v4.webp",
-    "badge": "card-back-badge-v4.webp",
-    "frameGoldMask": "card-back-frame-gold-mask-v4.webp",
-    "badgeGoldMask": "card-back-badge-gold-mask-v4.webp",
+    "base": "card-back-base-v4-pwa.webp",
+    "frame": "card-back-frame-v4-pwa.webp",
+    "badge": "card-back-badge-v4-pwa.webp",
+    "frameGoldMask": "card-back-frame-gold-mask-v4-pwa.webp",
+    "badgeGoldMask": "card-back-badge-gold-mask-v4-pwa.webp",
     "masks": {
       "frameGoldMask": {
         "nonzeroPixels": 152458,
